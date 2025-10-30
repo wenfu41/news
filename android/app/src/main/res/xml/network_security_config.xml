@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">unsplash.com</domain>
+        <domain includeSubdomains="true">images.unsplash.com</domain>
+        <domain includeSubdomains="true">example.com</domain>
+        <domain includeSubdomains="true">techcrunch.com</domain>
+        <domain includeSubdomains="true">wired.com</domain>
+        <domain includeSubdomains="true">theverge.com</domain>
+        <domain includeSubdomains="true">tesla.com</domain>
+        <domain includeSubdomains="true">apple.com</domain>
+        <domain includeSubdomains="true">openai.com</domain>
+        <domain includeSubdomains="true">arstechnica.com</domain>
+        <domain includeSubdomains="true">ibm.com</domain>
+        <domain includeSubdomains="true">reuters.com</domain>
+        <domain includeSubdomains="true">microsoft.com</domain>
+        <domain includeSubdomains="true">meta.com</domain>
+        <domain includeSubdomains="true">byd.com</domain>
+        <domain includeSubdomains="true">nvidia.com</domain>
+        <domain includeSubdomains="true">harmonyos.com</domain>
+    </domain-config>
+
+    <!-- 允许所有HTTPS连接 -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>
