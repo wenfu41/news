@@ -152,11 +152,7 @@ lib/
 ### API配置
 应用使用NewsAPI.org作为新闻数据源：
 
-```env
-# 环境变量配置
-NEWS_API_KEY=e445eef60ead405a9091ad10d05b2daf
-NEWS_API_BASE_URL=https://newsapi.org/v2
-```
+
 
 ### 数据库配置
 - **本地缓存**: SQLite数据库
